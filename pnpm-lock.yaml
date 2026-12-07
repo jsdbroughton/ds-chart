@@ -27,8 +27,8 @@ importers:
         specifier: 3.10.2
         version: 3.10.2
       webpack-dev-server:
-        specifier: 6.1.0
-        version: 6.1.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0)
+        specifier: 6.2.0
+        version: 6.2.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0)
 
 packages:
 
@@ -2274,8 +2274,8 @@ packages:
     resolution: {integrity: sha512-XE6G4+YTTkT2a0UWb2kjZe8xNwf8bIbnqpc/IS/idOBVhyves0mK5OJgeocjx7q5pvX/6m23xuzVPYT1uGM73w==}
     engines: {node: '>=6'}
 
-  p-retry@8.0.1:
-    resolution: {integrity: sha512-NAigyu8hfvJe7MsS18mnc4is0MZtau3QMdBklaJKK23oBQb6occO3UPM3vHmTckW8KhfyjMZaUOqdTFEYliHgg==}
+  p-retry@9.0.0:
+    resolution: {integrity: sha512-HuEats8gYn/UUYa5uyveyQGv75mQmwdFtuMgnZlS12dj/7bdnJSO6keaTjgcZUhvkANTj5EO3lACUmV3xmgj0Q==}
     engines: {node: '>=22'}
 
   p-try@1.0.0:
@@ -2648,6 +2648,16 @@ packages:
 
   schema-utils@4.8.5:
     resolution: {integrity: sha512-K1RRP7aTUAY2lGXNzPwjMK6AMMzbETdpF3pTPMEnH/RrpmPx6K1X47/gSebrV+1I9pRcgpwZwqpYBlyZAsliiw==}
+    engines: {node: '>= 10.13.0'}
+    hasBin: true
+    peerDependencies:
+      webpack: ^5.0.0
+    peerDependenciesMeta:
+      webpack:
+        optional: true
+
+  schema-utils@4.8.6:
+    resolution: {integrity: sha512-p1AakpIb7UaoNejuUDx3I4Szh1rRrTurfbHpdyeUvOLWeZ+2D93xepCWWb1bhA9l/Ca0msnHIxtRAVXknESeHA==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -3135,8 +3145,8 @@ packages:
     peerDependencies:
       webpack: ^4.0.0 || ^5.0.0
 
-  webpack-dev-middleware@8.6.3:
-    resolution: {integrity: sha512-dDxACv07a+8mOYnQusKjndG7HEIdKJA1bimx4mCfZKu0jDaq5EbaeFaAuNtTdbkKFgg9mtmCpc5ZTjtFxszpNg==}
+  webpack-dev-middleware@8.7.1:
+    resolution: {integrity: sha512-YAragnD6ShuWfgmwPZSi8pdajh4daVMRG6tBG13f7+s0Ql9JItfAV2BCERGRp9uOIMGrOlc9s2bPeCk1Mw4ypA==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -3155,8 +3165,8 @@ packages:
       webpack-cli:
         optional: true
 
-  webpack-dev-server@6.1.0:
-    resolution: {integrity: sha512-T52SEoefJWZDgiYRMeQn4q/w9EVIZjBNWfy/WNRR2+EosPwpUmdUY1Wj0b1Mk7+svgKXojdQTP425fJ+DN58yg==}
+  webpack-dev-server@6.2.0:
+    resolution: {integrity: sha512-LJ1SFroh10Myxl3cw47Hh7bE8jRO2xS84cpaaeMfvbG3BtyEo6OGtJgeOxvVcNbYNyekTzAusjSM7lHGk/jQKw==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -5969,7 +5979,7 @@ snapshots:
     dependencies:
       retry: 0.12.0
 
-  p-retry@8.0.1:
+  p-retry@9.0.0:
     dependencies:
       is-network-error: 1.3.2
 
@@ -6325,6 +6335,15 @@ snapshots:
       ajv-keywords: 3.5.2(ajv@6.15.0)
 
   schema-utils@4.8.5(webpack@5.113.0):
+    dependencies:
+      '@types/json-schema': 7.0.15
+      ajv: 8.20.0
+      ajv-formats: 3.0.1
+      ajv-keywords: 5.1.0(ajv@8.20.0)
+    optionalDependencies:
+      webpack: 5.113.0(postcss@7.0.39)(webpack-cli@3.3.12)
+
+  schema-utils@4.8.6(webpack@5.113.0):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
@@ -6929,12 +6948,11 @@ snapshots:
       webpack: 4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12)
       webpack-log: 2.0.0
 
-  webpack-dev-middleware@8.6.3(webpack@5.113.0):
+  webpack-dev-middleware@8.7.1(webpack@5.113.0):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
-      range-parser: 1.3.0
-      schema-utils: 4.8.5(webpack@5.113.0)
+      schema-utils: 4.8.6(webpack@5.113.0)
     optionalDependencies:
       webpack: 5.113.0(postcss@7.0.39)(webpack-cli@3.3.12)
       ws: 8.23.1
@@ -6984,7 +7002,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.1.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0):
+  webpack-dev-server@6.2.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0):
     dependencies:
       '@types/bonjour': 3.5.13
       '@types/connect-history-api-fallback': 1.5.4
@@ -7003,12 +7021,12 @@ snapshots:
       ipaddr.js: 2.5.0
       launch-editor: 2.14.2
       open: 11.0.4
-      p-retry: 8.0.1
-      schema-utils: 4.8.5(webpack@5.113.0)
+      p-retry: 9.0.0
+      schema-utils: 4.8.6(webpack@5.113.0)
       selfsigned: 5.5.0
       serve-index: 1.9.2(supports-color@6.1.0)
       tinyglobby: 0.2.17
-      webpack-dev-middleware: 8.6.3(webpack@5.113.0)
+      webpack-dev-middleware: 8.7.1(webpack@5.113.0)
       ws: 8.23.1
     optionalDependencies:
       webpack: 5.113.0(postcss@7.0.39)(webpack-cli@3.3.12)
