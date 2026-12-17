@@ -27,8 +27,8 @@ importers:
         specifier: 3.10.3
         version: 3.10.3
       webpack-dev-server:
-        specifier: 6.4.0
-        version: 6.4.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0)
+        specifier: 6.4.1
+        version: 6.4.1(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0)
 
 packages:
 
@@ -3001,10 +3001,6 @@ packages:
   watchpack@1.7.5:
     resolution: {integrity: sha512-9P3MWk6SrKjHsGkLT2KHXdQ/9SNkyoJbabxnKOoJepsvJjJG8uYTR3yTPxPQvNDI3w4Nz1xnE0TLHK4RIVe/MQ==}
 
-  watchpack@2.6.4:
-    resolution: {integrity: sha512-5H3Tce2GfzWbcr9VnSqyak2whFaONw4BdmI5BDnMXold4qSlCFd64XaMQESRh2vkDKmdUkv6rUo17UvZ9f9nXw==}
-    engines: {node: '>=10.13.0'}
-
   watchpack@2.8.0:
     resolution: {integrity: sha512-4FxpPce9Z1mlqDKSKJDmsFrnlkQnWW41Ne3AnLGV1jQFNgzp4YJOw78Em68PiuWVPIzyc/4NwjU556BImZCT3w==}
     engines: {node: '>=10.13.0'}
@@ -3045,8 +3041,8 @@ packages:
       webpack-cli:
         optional: true
 
-  webpack-dev-server@6.4.0:
-    resolution: {integrity: sha512-UEaFXSrSUEhWuAxYGTKOQmnuKaZzqP1VHGd7ke7gO2XRdu6CVcl1CxWyGom/E70GCwtNuEOtPkMaAjiTx9wRnw==}
+  webpack-dev-server@6.4.1:
+    resolution: {integrity: sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -6631,10 +6627,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  watchpack@2.6.4:
-    dependencies:
-      graceful-fs: 4.2.12
-
   watchpack@2.8.0:
     dependencies:
       graceful-fs: 4.2.12
@@ -6721,7 +6713,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.4.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0):
+  webpack-dev-server@6.4.1(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.113.0):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -6815,7 +6807,7 @@ snapshots:
       minimizer-webpack-plugin: 5.16.1(postcss@7.0.39)(webpack@5.113.0)
       schema-utils: 4.8.7(webpack@5.113.0)
       tapable: 2.3.6
-      watchpack: 2.6.4
+      watchpack: 2.8.0
       webpack-sources: 3.8.0
     optionalDependencies:
       webpack-cli: 3.3.12(webpack@4.47.0)
