@@ -27,8 +27,8 @@ importers:
         specifier: 3.10.3
         version: 3.10.3
       webpack-dev-server:
-        specifier: 6.4.1
-        version: 6.4.1(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.114.1)
+        specifier: 6.5.0
+        version: 6.5.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.114.1)
 
 packages:
 
@@ -3026,8 +3026,8 @@ packages:
     peerDependencies:
       webpack: ^4.0.0 || ^5.0.0
 
-  webpack-dev-middleware@8.9.1:
-    resolution: {integrity: sha512-mhgm35HT7g1KVFMS4pIRPU3Qm83/CwPmGyetCGoJYH1FtpfAV186No2vFo3u+Tg028KNvM85yGal1cKVvIo16w==}
+  webpack-dev-middleware@8.10.0:
+    resolution: {integrity: sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -3046,8 +3046,8 @@ packages:
       webpack-cli:
         optional: true
 
-  webpack-dev-server@6.4.1:
-    resolution: {integrity: sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==}
+  webpack-dev-server@6.5.0:
+    resolution: {integrity: sha512-+2saogHLuknGfh/amXhMDKJi0gaefYQInpzX0QxDa3+4MwjstI6dHsUSdHY2tEwkp17q8Hq900fNyQV6k5zthQ==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -6668,7 +6668,7 @@ snapshots:
       webpack: 4.47.0(supports-color@6.1.0)(webpack-cli@3.3.12)
       webpack-log: 2.0.0
 
-  webpack-dev-middleware@8.9.1(webpack@5.114.1):
+  webpack-dev-middleware@8.10.0(webpack@5.114.1):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
@@ -6722,7 +6722,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.4.1(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.114.1):
+  webpack-dev-server@6.5.0(supports-color@6.1.0)(webpack-cli@3.3.12)(webpack@5.114.1):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -6742,7 +6742,7 @@ snapshots:
       schema-utils: 4.8.7(webpack@5.114.1)
       serve-index: 1.9.2(supports-color@6.1.0)
       watchpack: 2.8.1
-      webpack-dev-middleware: 8.9.1(webpack@5.114.1)
+      webpack-dev-middleware: 8.10.0(webpack@5.114.1)
       ws: 8.23.4
     optionalDependencies:
       webpack: 5.114.1(postcss@7.0.39)(webpack-cli@3.3.12)
